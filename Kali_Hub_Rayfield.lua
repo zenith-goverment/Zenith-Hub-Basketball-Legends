@@ -16,9 +16,9 @@ local Hrp = cloneref(Char:WaitForChild("HumanoidRootPart")) or cloneref(Char:Fin
 local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 
 local Window = Rayfield:CreateWindow({
-    Name = "Kali Hub",
-    LoadingTitle = "Kali Hub",
-    LoadingSubtitle = "by @wrl11 & @aylonthegiant | discord.gg/epNcR8Ce89",
+    Name = "Zenith Hub",
+    LoadingTitle = "Zenith Hub",
+    LoadingSubtitle = "by @cakisbetter",
     ConfigurationSaving = {
         Enabled = true,
         FolderName = "KaliHub",
@@ -26,7 +26,7 @@ local Window = Rayfield:CreateWindow({
     },
     Discord = {
         Enabled = true,
-        Invite = "epNcR8Ce89",
+        Invite = "zenith",
         RememberJoins = true
     },
     KeySystem = false,
